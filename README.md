@@ -1,4 +1,4 @@
-# 📚 Estudiantes API
+# Estudiantes API
 
 API REST construida con **Node.js** y **Express.js** para administrar una lista de estudiantes almacenada en memoria (array de JavaScript, sin base de datos).
 
